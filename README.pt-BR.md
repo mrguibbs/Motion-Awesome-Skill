@@ -165,7 +165,7 @@ Todas as opções estão em [docs/SCENES.md](docs/SCENES.md), em inglês. O movi
 | **A voz do computador** | Escreva a frase em `"say"` | Rascunho e ritmo |
 | **Sem voz** | Não coloque nenhum dos dois | Vídeos só com texto |
 
-Antes de publicar uma voz do computador, confira a licença dela. As vozes do sistema da Apple, por exemplo, são para uso pessoal e não comercial. Nenhuma voz vem neste repositório, e as prévias sem som acima foram cronometradas com uma.
+Antes de publicar uma voz do computador, confira a licença dela. As vozes do sistema da Apple, por exemplo, são para uso pessoal e não comercial. Nenhuma voz vem neste repositório, e as prévias verticais acima, que tocam sem som, foram cronometradas com uma.
 
 Para ver as vozes que você tem em um idioma:
 

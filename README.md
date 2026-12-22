@@ -167,7 +167,7 @@ Every option is explained in [docs/SCENES.md](docs/SCENES.md). The movement, col
 | **Your computer's voice** | Write the sentence in `"say"` | Drafts and timing |
 | **No voice** | Leave both out | Text-led videos |
 
-Before you publish a computer voice, check its licence. Apple's system voices, for example, are for personal, non-commercial use. No voice is included in this repo, and the silent previews above were timed with one.
+Before you publish a computer voice, check its licence. Apple's system voices, for example, are for personal, non-commercial use. No voice is included in this repo, and the vertical previews above, which play without sound, were timed with one.
 
 To see the voices you have for a language:
 
