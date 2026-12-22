@@ -1,0 +1,15 @@
+{
+  "format": "9:16",
+  "lang": "pt-BR",
+  "locale": "pt-BR",
+  "theme": { "accent": "#1FC77E", "ink": "#0B2A22", "paper": "#F7FFFA" },
+  "music": "auto",
+  "captions": true,
+  "scenes": [
+    { "type": "hook", "text": "Seu negócio cabe num ponto", "accent": "num ponto", "say": "O seu negócio inteiro cabe num ponto." },
+    { "type": "message", "head": "Ele conversa", "from": "Cliente", "text": "Oi! Vocês abrem no sábado?", "reply": "Abrimos sim!", "say": "Ele conversa com quem chega." },
+    { "type": "price", "head": "Ele vende", "prefix": "R$ ", "was": 120, "now": 89.9, "note": "Preço de exemplo", "say": "Mostra a sua oferta, sem enrolação." },
+    { "type": "checklist", "head": "Ele organiza", "items": ["Você escreve", "Ele fala", "O vídeo sai pronto"], "say": "Você escreve, ele fala, e o vídeo sai pronto." },
+    { "type": "end", "head": "E termina aqui", "accent": "aqui", "button": "Quero o meu", "name": "@seunome", "say": "E termina no seu botão." }
+  ]
+}

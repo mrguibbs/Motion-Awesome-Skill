@@ -1,0 +1,15 @@
+{
+  "format": "9:16",
+  "lang": "en-US",
+  "theme": { "accent": "#FFC812" },
+  "music": "auto",
+  "captions": false,
+  "scenes": [
+    { "type": "hook", "text": "This dot will sell your idea", "accent": "your idea", "say": "This dot is going to sell your idea." },
+    { "type": "ask", "head": "It asks", "text": "how do I explain my app?", "say": "It starts with the question people already have." },
+    { "type": "message", "head": "It answers", "from": "Customer", "text": "Can it do that for me?", "reply": "Yes. Watch.", "say": "It answers like a person would." },
+    { "type": "checklist", "head": "It explains", "items": ["What it is", "Who it is for", "Why now"], "say": "What it is, who it is for, and why now." },
+    { "type": "number", "head": "It counts", "value": 10, "label": "scenes to mix", "say": "Ten scenes, one shape, no cuts." },
+    { "type": "end", "head": "Then it gets pressed", "accent": "pressed", "button": "Make yours", "name": "@yourname", "say": "And then, it gets pressed." }
+  ]
+}

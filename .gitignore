@@ -1,0 +1,16 @@
+# your own videos stay on your computer
+videos/*
+!videos/README.md
+
+# made by awesome.mjs
+build/
+look/
+draft.mp4
+final.mp4
+captions.srt
+
+node_modules/
+.env*
+.DS_Store
+.claude/settings.local.json
+

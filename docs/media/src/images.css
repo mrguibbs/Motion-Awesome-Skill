@@ -1,0 +1,8 @@
+@font-face { font-family: Inter; src: url("../../../vendor/fonts/InterVariable.woff2") format("woff2"); font-weight: 100 900; }
+* { box-sizing: border-box; margin: 0; }
+body { width: 1600px; background: #EDE7D8; color: #15120C; font-family: Inter, sans-serif; }
+#main { width: 1600px; overflow: hidden; position: relative; background: #EDE7D8; }
+figcaption, h2 { font-size: 36px; font-weight: 800; letter-spacing: -.045em; margin-top: 16px; }
+p { font-size: 25px; font-weight: 550; letter-spacing: -.025em; margin-top: 4px; }
+.b { border-radius: 28px; overflow: hidden; position: relative; background: #15120C; box-shadow: 0 16px 36px #0000002e; }
+.b img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 44%; display: block; }

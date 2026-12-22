@@ -1,0 +1,35 @@
+{
+  "format": "1600x500",
+  "scenes": [
+    {
+      "type": "hook",
+      "text": "Motion Awesome",
+      "seconds": 2.4
+    },
+    {
+      "type": "ask",
+      "text": "one shape plays every part",
+      "seconds": 3
+    },
+    {
+      "type": "app",
+      "head": "Even your app",
+      "accent": "your app",
+      "file": "../../../../examples/your-files/app.jpg",
+      "seconds": 2.2
+    },
+    {
+      "type": "price",
+      "head": "Even your offer",
+      "accent": "your offer",
+      "was": 49,
+      "now": 29,
+      "seconds": 3
+    },
+    {
+      "type": "end",
+      "button": "Make yours",
+      "seconds": 2.6
+    }
+  ]
+}

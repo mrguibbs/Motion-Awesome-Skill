@@ -1,0 +1,15 @@
+{
+  "format": "9:16",
+  "scenes": [
+    { "type": "hook", "text": "It starts as a full stop", "accent": "full stop" },
+    { "type": "ask", "head": "Then a question", "text": "is it worth it?" },
+    { "type": "message", "head": "A reply", "text": "Is it hard to use?", "reply": "Not at all." },
+    { "type": "app", "head": "Your app", "file": "../../../../examples/your-files/app.jpg" },
+    { "type": "number", "head": "A number", "value": 24, "label": "example value" },
+    { "type": "compare", "head": "A chart", "a": { "label": "Before", "value": 12 }, "b": { "label": "After", "value": 30 }, "note": "Example values" },
+    { "type": "checklist", "head": "A list", "items": ["Write it", "Hear it", "Post it"] },
+    { "type": "price", "head": "An offer", "was": 49, "now": 29, "note": "Example price" },
+    { "type": "media", "head": "Your photo", "file": "../../../../examples/your-files/picture-1.jpg" },
+    { "type": "end", "head": "And a button", "button": "Make yours", "name": "@yourname" }
+  ]
+}

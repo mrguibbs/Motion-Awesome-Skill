@@ -1,0 +1,5 @@
+@font-face { font-family: Inter; src: url("../vendor/fonts/InterVariable.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+* { margin: 0; }
+html, body { overflow: hidden; background: #000; }
+#main { position: absolute; left: 0; top: 0; overflow: hidden; }
+#film { display: block; width: 100%; height: 100%; }

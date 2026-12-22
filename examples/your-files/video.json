@@ -1,0 +1,15 @@
+{
+  "format": "16:9",
+  "lang": "en-US",
+  "theme": { "accent": "#FF6B57", "ink": "#1A1026", "paper": "#FFF9F6" },
+  "music": "auto",
+  "scenes": [
+    { "type": "hook", "text": "Bring your own files", "accent": "own files" },
+    { "type": "app", "head": "Your app, in motion", "accent": "in motion", "file": "app.jpg" },
+    { "type": "media", "head": "Your picture", "file": "picture-1.jpg" },
+    { "type": "media", "full": true, "head": "Your clip, full screen", "accent": "full screen", "file": "clip.mp4", "start": 0, "seconds": 3.6 },
+    { "type": "compare", "head": "Your numbers", "a": { "label": "Before", "value": 12 }, "b": { "label": "After", "value": 30 }, "note": "Example values" },
+    { "type": "price", "head": "Your offer", "was": 49, "now": 29, "note": "Example price" },
+    { "type": "end", "head": "Your button", "button": "Try it now", "name": "@yourname" }
+  ]
+}

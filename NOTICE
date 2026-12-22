@@ -1,0 +1,22 @@
+Motion Awesome Skill
+A narrated-commercial style and one-command video maker, by MrGuibbs (github.com/mrguibbs).
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+awesome.mjs, awesome/, examples/, docs/ and SKILL.md were written for this repository.
+
+It includes work by other people, under their own licences:
+
+  engine/render.mjs and engine/_cdp.mjs
+    From motionmaxxing by Tejas Makwana (x.com/makwanatejas170)
+    github.com/Tejashmakwana/motionmaxxing · part of FinalMotion, finalmotion.video
+    Apache License 2.0 (engine/LICENSE). _cdp.mjs was changed: Chrome starts with
+    three extra flags so that every frame is fully painted before it is captured.
+    Tejas Makwana has not endorsed this repository.
+
+  vendor/fonts/InterVariable.woff2
+    Inter, SIL Open Font License 1.1 (vendor/fonts/LICENSE.txt)
+
+The computer voices used for draft narration belong to the maker of your operating
+system. They are not part of this repository, and their own licence applies.
+
+This is an independent project. It contains no files from other motion packs or courses.
